@@ -1,13 +1,11 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tokyo-cityscape.jpg">
+  <img src="assets/tokyo-cityscape.jpg" alt="ASCII Tokyo cityscape — from ascii-skill launch reel" width="100%">
+</picture>
+
 <div align="center">
 
-```
-    ___       __            _____ __           __
-   /   | ____/ /___ ___  __/ ___// /___  _____/ /__
-  / /| |/ __  / __ `/ / / /\__ \/ / __ \/ ___/ //_/
- / ___ / /_/ / /_/ / /_/ /___/ / / /_/ / /__/ ,<   
-/_/  |_\__,_/\__,_/\__, //____/_/\____/\___/_/|_|  
-                  /____/                            
-```
+<br>
 
 **crafted software · ai agents · shipped fast**
 
@@ -27,6 +25,61 @@ i am **arjun** — a 14-year-old developer and founder building software that sc
 i believe in shipping fast, iterating relentlessly, and creating tools that feel **crafted**. quiet, intentional, and powerful.
 
 currently building [**Loopy**](https://loopy.yachts) — a local agent company that keeps builds moving.
+
+---
+
+## ascii — reimagined
+
+<p align="center">
+  <img src="assets/launch-frame.jpg" alt="ascii-skill launch reel" width="90%">
+</p>
+
+<p align="center">
+  <em>A custom ASCII design engine built for AI agents — from the <a href="https://gitlab.com/arjunkshah/ascii-skill">ascii-skill</a> launch reel</em>
+</p>
+
+<table align="center">
+<tr>
+<td align="center" width="25%">
+  <strong>124</strong><br>
+  <sub>GENERATORS</sub>
+</td>
+<td align="center" width="25%">
+  <strong>420+</strong><br>
+  <sub>KEYWORDS</sub>
+</td>
+<td align="center" width="25%">
+  <strong>15</strong><br>
+  <sub>STYLES</sub>
+</td>
+<td align="center" width="25%">
+  <strong>14</strong><br>
+  <sub>PALETTES</sub>
+</td>
+</tr>
+</table>
+
+<br>
+
+<p align="center">
+  <img src="assets/tokyo-cityscape.jpg" alt="Tokyo cityscape" width="32%">
+  &nbsp;
+  <img src="assets/galaxy.jpg" alt="Galaxy" width="32%">
+  &nbsp;
+  <img src="assets/dragon-statue.jpg" alt="Dragon statue" width="32%">
+</p>
+
+<p align="center">
+  <img src="assets/cherry-blossom.jpg" alt="Cherry blossom" width="32%">
+  &nbsp;
+  <img src="assets/starry-night.jpg" alt="Starry night" width="32%">
+</p>
+
+<p align="center">
+  <a href="https://gitlab.com/arjunkshah/ascii-skill"><strong>→ get ascii-skill</strong></a>
+  &nbsp;·&nbsp;
+  <code>npx skills add arjunkshah/ascii-skill</code>
+</p>
 
 ---
 
@@ -117,6 +170,6 @@ i'm always open to talking about startups, artificial intelligence, or design.
 
 <br><br>
 
-*this readme lives in [`arjunkshah/arjunkshah`](https://gitlab.com/arjunkshah/arjunkshah) — my gitlab profile repo*
+*banner art from the [ascii-skill launch reel](https://gitlab.com/arjunkshah/ascii-skill) · tokyo cityscape, galaxy, dragon statue, cherry blossom, starry night*
 
 </div>
