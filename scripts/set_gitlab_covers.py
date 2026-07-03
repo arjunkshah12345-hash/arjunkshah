@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -16,6 +17,7 @@ import yaml
 from PIL import Image, ImageDraw, ImageFont
 
 DOWNLOADS = Path("/Users/arjunkshah21/Downloads")
+ASCII_WALL = Path.home() / "Pictures/Wallpapers/ascii-rotating"
 OUT_DIR = DOWNLOADS / "arjunkshah" / "covers"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -31,23 +33,22 @@ LOGO_MAP: dict[str, str] = {
     "arjunkshah": "arjunkshah/assets/tokyo-cityscape.jpg",
     "opencode-orchestration": "opencodeorchestration/launch-video/assets/logo.svg",
     "supercompress": "supercompress/web/assets/img/og-image.png",
-    "supercompress-frontend": "supercompress/web/assets/img/og-image.png",
+    "supercompress-frontend": str(ASCII_WALL / "galaxy_v1.png"),
     "supercompress-nn": "supercompress/web/assets/img/favicon-48.png",
-    "supercompress-test": "supercompress/web/assets/img/favicon-48.png",
+    "supercompress-test": str(ASCII_WALL / "moon_v1.png"),
     "loopy": "loopy/web/favicon.svg",
     "loopy-mac-app": "loopy-mac-app/build/icon-1024.png",
-    "synara-loopy": "synara/apps/web/public/synara-logo.svg",
-    "test-loopy": "loopy/web/favicon.svg",
-    "yachathon-loopy": "loopy/web/favicon.svg",
+    "synara-loopy": str(ASCII_WALL / "forest_v1.png"),
+    "test-loopy": str(ASCII_WALL / "mountains_v1.png"),
+    "yachathon-loopy": str(ASCII_WALL / "ocean_v1.png"),
     "goalbuddy": "goalbuddy/internal/site/assets/goalbuddy-logo.svg",
     "jasmine": "/tmp/jasmine-logo.png",
     "portfolio": "arjunkshah-portfolio/FireProfilePhoto_headshot.png",
-    "portfolio-jasmine": "/tmp/jasmine-logo.png",
-    "howtohackathon": "ideatr_test/howtohackathon/public/howtohackathon.svg",
+    "portfolio-jasmine": str(ASCII_WALL / "cherry_blossom_v1.png"),
+    "forge": "evedevcool/forge/site/assets/02-terminal.png",
     "viewster": "viewster/public/logo.svg",
-    "forge": "evedevcool/forge/site/assets/01-app.png",
     "clonky": "clonky/public/icons/icon.svg",
-    "clonky-landing": "clonky/public/icons/icon.svg",
+    "clonky-landing": str(ASCII_WALL / "mountains_v1.png"),
     "synara": "synara/apps/web/public/synara-logo.svg",
     "buildersshipbycursor": "buildersshipbycursor/web/assets/images/circular-mark.svg",
     "designthieves": "designthieves/src/app/icon.svg",
@@ -56,31 +57,31 @@ LOGO_MAP: dict[str, str] = {
     "token-optimizer": "token-optimizer/skills/token-optimizer/assets/logo.svg",
     "blacklistedaiproxy": "modelbypass/BlacklistedAIProxy/desktop/wrb-dashboard-tauri/public/favicon.svg",
     "automaticsaas": "automaticsaas/src/app/favicon.ico",
-    "chattymaker": "chattymaker/src/app/favicon.ico",
-    "design-skill": "designthieves/src/app/icon.svg",
+    "chattymaker": str(ASCII_WALL / "galaxy_v1.png"),
+    "design-skill": str(ASCII_WALL / "cityscape_v1.png"),
     "neural-organism-in-a-jar": "ascii-skill/video/public/ascii/galaxy_v1.png",
     "uncodex-skill": "ascii-skill/video/public/ascii/dragon_statue_v1.png",
-    "hermes-agent-self-evolution": "ascii-skill/video/public/ascii/dragon_statue_v1.png",
+    "hermes-agent-self-evolution": str(ASCII_WALL / "tiger_v1.png"),
     "tokenop": "token-optimizer/skills/token-optimizer/assets/logo.svg",
-    "payout-ledger": "automaticsaas/src/app/favicon.ico",
+    "payout-ledger": str(ASCII_WALL / "sunset_v1.png"),
     "rooted": "rooted-downloads/rooted.ai/custom/public/favicon.ico",
-    "rooted-ai": "rooted-downloads/rooted.ai/custom/public/favicon.ico",
-    "rooted.ai": "rooted-downloads/rooted.ai/custom/public/favicon.ico",
+    "rooted-ai": str(ASCII_WALL / "forest_v1.png"),
+    "rooted.ai": str(ASCII_WALL / "cherry_blossom_v1.png"),
     "ideatr-final": "ideatr/ideatr-main/public/favicon.ico",
-    "ideatr-test": "ideatr/ideatr-main/public/favicon.ico",
+    "ideatr-test": str(ASCII_WALL / "castle_v1.png"),
     "Typing-Club-Bot": "ascii-skill/video/public/ascii/cherry_blossom_v1.png",
     "Vortex21-X.github.io": "ascii-skill/video/public/ascii/galaxy_v1.png",
     "Whisky": "mono/mono/apps/web/public/favicon.svg",
-    "open-lovable": "designthieves/src/app/icon.svg",
-    "style-stealer": "designthieves/src/app/icon.svg",
-    "dihsign-jasmine-ui": "/tmp/jasmine-logo.png",
-    "occ": "mono/mono/apps/web/public/favicon.svg",
-    "harbor": "evedevcool/forge/site/assets/02-terminal.png",
-    "cohort": "buildersshipbycursor/web/assets/images/circular-mark.svg",
-    "hackathon-online": "ideatr_test/howtohackathon/public/howtohackathon.svg",
-    "milpitas-hacks": "ideatr_test/howtohackathon/public/howtohackathon.svg",
+    "open-lovable": str(ASCII_WALL / "tiger_v1.png"),
+    "style-stealer": str(ASCII_WALL / "moon_v1.png"),
+    "dihsign-jasmine-ui": str(ASCII_WALL / "sunset_v1.png"),
+    "occ": str(ASCII_WALL / "forest_v1.png"),
+    "harbor": str(ASCII_WALL / "ocean_v1.png"),
+    "cohort": str(ASCII_WALL / "cherry_blossom_v1.png"),
+    "hackathon-online": str(ASCII_WALL / "starry_night_v1.png"),
+    "milpitas-hacks": str(ASCII_WALL / "dragon_statue_v1.png"),
     "immersive-rare-ones": "ascii-skill/video/public/ascii/starry_night_v1.png",
-    "immersiverareones": "ascii-skill/video/public/ascii/starry_night_v1.png",
+    "immersiverareones": str(ASCII_WALL / "moon_v1.png"),
 }
 
 THEMES: dict[str, tuple[tuple[int, int, int], tuple[int, int, int], str]] = {
@@ -139,6 +140,21 @@ LOGO_CANDIDATES = [
 def slug_words(path: str) -> str:
     words = re.sub(r"[_\-.]", " ", path).split()
     return "".join(w[:1].upper() + w[1:4] for w in words[:3]) or path[:3].upper()
+
+
+def ascii_scenes() -> list[Path]:
+    scenes = sorted(ASCII_WALL.glob("*_v1.png"))
+    alt = sorted((DOWNLOADS / "ascii-skill/video/public/ascii").glob("*_v1.png"))
+    merged = scenes + [p for p in alt if p.name not in {s.name for s in scenes}]
+    return merged or scenes
+
+
+def unique_ascii_scene(path: str) -> Path | None:
+    scenes = ascii_scenes()
+    if not scenes:
+        return None
+    digest = int(hashlib.md5(path.encode()).hexdigest(), 16)
+    return scenes[digest % len(scenes)]
 
 
 def pick_theme(path: str, description: str | None) -> str:
@@ -350,8 +366,13 @@ def main() -> int:
                 prepare_cover(asset, cover)
                 source = f"logo:{asset.name}"
             else:
-                generate_cover(path, theme, cover)
-                source = f"generated:{theme}"
+                scene = unique_ascii_scene(path)
+                if scene and scene.exists():
+                    prepare_cover(scene, cover)
+                    source = f"ascii:{scene.stem}"
+                else:
+                    generate_cover(path, theme, cover)
+                    source = f"generated:{theme}"
             ok, msg = upload_avatar(p, cover)
             if ok:
                 results["ok"].append((path, source))
