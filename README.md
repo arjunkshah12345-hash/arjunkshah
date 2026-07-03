@@ -24,7 +24,7 @@
 
 <br>
 
-<sub>86 repos · building at the intersection of AI, product design, and execution</sub>
+<sub>86 repos · ★ 9 starred flagships · every repo has cover art + topics</sub>
 
 </div>
 
@@ -184,18 +184,95 @@ a Chrome extension that modifies page content for dyslexic readers. accessibilit
 
 ---
 
-## flagship projects
+## ★ flagship projects
 
-> the six repos worth starting with — pin these on my [gitlab profile](https://gitlab.com/arjunkshah)
+> starred on my [gitlab profile](https://gitlab.com/arjunkshah) — start here
 
-| | project | what it does | links |
-|:---:|:--------|:-------------|:------|
-| 🔄 | **Loopy** | autonomous engineer — idea → shipped product | [site](https://loopy.yachts) · [gitlab](https://gitlab.com/arjunkshah/loopy) · [mac app](https://gitlab.com/arjunkshah/loopy-mac-app) |
-| 🧠 | **Supercompress** | neural context compression for long-running agents | [site](https://supercompress.dev) · [gitlab](https://gitlab.com/arjunkshah/supercompress) · [frontend](https://gitlab.com/arjunkshah/supercompress-frontend) |
-| 🎛️ | **opencode orchestrator** | dashboard for every running opencode session | [gitlab](https://gitlab.com/arjunkshah/opencode-orchestration) |
-| 🎨 | **ascii-skill** | teach any agent world-class ASCII art | [gitlab](https://gitlab.com/arjunkshah/ascii-skill) |
-| ✦ | **Jasmine** | AI frontend design with stronger taste | [site](https://tryjasmine.dev) · [gitlab](https://gitlab.com/arjunkshah/jasmine) |
-| 🌐 | **portfolio** | this site, in source form | [arjunshah.xyz](https://arjunshah.xyz) · [gitlab](https://gitlab.com/arjunkshah/portfolio) |
+<table>
+<tr>
+<td align="center" width="25%">
+  <a href="https://gitlab.com/arjunkshah/loopy">
+    <img src="https://gitlab.com/arjunkshah/loopy/-/avatar?width=80" width="80" style="border-radius:12px"/><br>
+    <strong>Loopy</strong><br>
+    <sub>autonomous engineer</sub>
+  </a><br>
+  <a href="https://loopy.yachts">loopy.yachts</a>
+</td>
+<td align="center" width="25%">
+  <a href="https://gitlab.com/arjunkshah/supercompress">
+    <img src="https://gitlab.com/arjunkshah/supercompress/-/avatar?width=80" width="80" style="border-radius:12px"/><br>
+    <strong>Supercompress</strong><br>
+    <sub>context compression</sub>
+  </a><br>
+  <a href="https://supercompress.dev">supercompress.dev</a>
+</td>
+<td align="center" width="25%">
+  <a href="https://gitlab.com/arjunkshah/opencode-orchestration">
+    <img src="https://gitlab.com/arjunkshah/opencode-orchestration/-/avatar?width=80" width="80" style="border-radius:12px"/><br>
+    <strong>opencode orch</strong><br>
+    <sub>agent dashboard</sub>
+  </a>
+</td>
+<td align="center" width="25%">
+  <a href="https://gitlab.com/arjunkshah/ascii-skill">
+    <img src="https://gitlab.com/arjunkshah/ascii-skill/-/avatar?width=80" width="80" style="border-radius:12px"/><br>
+    <strong>ascii-skill</strong><br>
+    <sub>ASCII for agents</sub>
+  </a>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+  <a href="https://gitlab.com/arjunkshah/jasmine">
+    <img src="https://gitlab.com/arjunkshah/jasmine/-/avatar?width=80" width="80" style="border-radius:12px"/><br>
+    <strong>Jasmine</strong><br>
+    <sub>AI design taste</sub>
+  </a><br>
+  <a href="https://tryjasmine.dev">tryjasmine.dev</a>
+</td>
+<td align="center" width="25%">
+  <a href="https://gitlab.com/arjunkshah/portfolio">
+    <img src="https://gitlab.com/arjunkshah/portfolio/-/avatar?width=80" width="80" style="border-radius:12px"/><br>
+    <strong>portfolio</strong><br>
+    <sub>arjunshah.xyz</sub>
+  </a>
+</td>
+<td align="center" width="25%">
+  <a href="https://gitlab.com/arjunkshah/goalbuddy">
+    <img src="https://gitlab.com/arjunkshah/goalbuddy/-/avatar?width=80" width="80" style="border-radius:12px"/><br>
+    <strong>goalbuddy</strong><br>
+    <sub>goal tracking</sub>
+  </a>
+</td>
+<td align="center" width="25%">
+  <a href="https://gitlab.com/arjunkshah/brutal-ui">
+    <img src="https://gitlab.com/arjunkshah/brutal-ui/-/avatar?width=80" width="80" style="border-radius:12px"/><br>
+    <strong>brutal-ui</strong><br>
+    <sub>brutalist components</sub>
+  </a>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+  <a href="https://gitlab.com/arjunkshah/neural-organism-in-a-jar">
+    <img src="https://gitlab.com/arjunkshah/neural-organism-in-a-jar/-/avatar?width=80" width="80" style="border-radius:12px"/><br>
+    <strong>neural organism</strong><br>
+    <sub>NN on raspberry pi</sub>
+  </a>
+</td>
+<td align="center" width="25%">
+  <a href="https://gitlab.com/arjunkshah/loopy-mac-app">
+    <img src="https://gitlab.com/arjunkshah/loopy-mac-app/-/avatar?width=80" width="80" style="border-radius:12px"/><br>
+    <strong>loopy mac</strong><br>
+    <sub>SwiftUI client</sub>
+  </a>
+</td>
+<td align="center" colspan="2">
+  <br>
+  <a href="./PROJECTS.md"><strong>→ browse all 86 repos by category</strong></a>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -234,83 +311,23 @@ a Chrome extension that modifies page content for dyslexic readers. accessibilit
 
 ---
 
-## all projects
+## repo organization
 
-<details open>
-<summary><strong>AI agents & skills</strong></summary>
+all **86 repos** are organized with cover images, descriptions, and topic tags.
 
-<br>
+| browse by topic | |
+|:----------------|:--|
+| `flagship` `featured` | ★ starred projects — start here |
+| `ai-agents` | Loopy, skills, orchestration, agents |
+| `compression` | Supercompress, token tools |
+| `design` `ui` | Jasmine, brutal-ui, portfolios |
+| `product` `tools` | ideatr, clonky, SaaS experiments |
+| `impact` `startup` | rooted.ai, LISA winner |
+| `experiments` | neural organism, simulations |
+| `hackathon` | hackathon builds |
+| `archive` | older tests and one-offs |
 
-| project | description |
-|:--------|:------------|
-| [ascii-skill](https://gitlab.com/arjunkshah/ascii-skill) | AI agent skill for world-class ASCII art — scenes, UI, 3D, animations |
-| [design-skill](https://gitlab.com/arjunkshah/design-skill) | frontend design taste for coding agents |
-| [opencode-orchestration](https://gitlab.com/arjunkshah/opencode-orchestration) | local-first dashboard for opencode agent sessions |
-| [goalbuddy](https://gitlab.com/arjunkshah/goalbuddy) | goal-tracking companion for builders |
-| [loopy](https://gitlab.com/arjunkshah/loopy) | autonomous software engineer |
-| [loopy-mac-app](https://gitlab.com/arjunkshah/loopy-mac-app) | native SwiftUI client for Loopy |
-| [uncodex-skill](https://gitlab.com/arjunkshah/uncodex-skill) | agent skill experiments |
-| [hermes-agent-self-evolution](https://gitlab.com/arjunkshah/hermes-agent-self-evolution) | self-evolving agent experiments |
-
-</details>
-
-<details>
-<summary><strong>compression & memory</strong></summary>
-
-<br>
-
-| project | description |
-|:--------|:------------|
-| [supercompress](https://gitlab.com/arjunkshah/supercompress) | core neural context compression engine |
-| [supercompress-frontend](https://gitlab.com/arjunkshah/supercompress-frontend) | web frontend for Supercompress |
-| [supercompress-nn](https://gitlab.com/arjunkshah/supercompress-nn) | neural network experiments |
-| [token-optimizer](https://gitlab.com/arjunkshah/token-optimizer) | token budget optimization for agents |
-
-</details>
-
-<details>
-<summary><strong>products & tools</strong></summary>
-
-<br>
-
-| project | description |
-|:--------|:------------|
-| [jasmine](https://gitlab.com/arjunkshah/jasmine) | AI frontend engineer with taste |
-| [howtohackathon](https://gitlab.com/arjunkshah/howtohackathon) | hackathon landing & resources |
-| [ideatr-final](https://gitlab.com/arjunkshah/ideatr-final) | clone any website as a modern React app |
-| [clonky](https://gitlab.com/arjunkshah/clonky) | cloning & site generation experiments |
-| [cohort](https://gitlab.com/arjunkshah/cohort) | cohort tooling |
-
-</details>
-
-<details>
-<summary><strong>design & UI</strong></summary>
-
-<br>
-
-| project | description |
-|:--------|:------------|
-| [brutal-ui](https://gitlab.com/arjunkshah/brutal-ui) | brutalist component library |
-| [portfolio](https://gitlab.com/arjunkshah/portfolio) | arjunshah.xyz source |
-| [dihsign-jasmine-ui](https://gitlab.com/arjunkshah/dihsign-jasmine-ui) | Jasmine UI experiments |
-
-</details>
-
-<details>
-<summary><strong>experiments & earlier work</strong></summary>
-
-<br>
-
-| project | description |
-|:--------|:------------|
-| [rooted](https://gitlab.com/arjunkshah/rooted) | Stanford GSB LISA health AI — rooted.ai |
-| [neural-organism-in-a-jar](https://gitlab.com/arjunkshah/neural-organism-in-a-jar) | evolving neural net on Raspberry Pi |
-| [open-lovable](https://gitlab.com/arjunkshah/open-lovable) | open lovable experiments |
-| [milpitas-hacks](https://gitlab.com/arjunkshah/milpitas-hacks) | local hackathon work |
-
-</details>
-
-→ full index in **[PROJECTS.md](./PROJECTS.md)**
+→ full categorized index: **[PROJECTS.md](./PROJECTS.md)**
 
 ---
 
