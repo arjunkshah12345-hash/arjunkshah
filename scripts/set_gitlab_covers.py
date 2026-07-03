@@ -353,9 +353,6 @@ def main() -> int:
 
     for p in projects:
         path = p["path"]
-        if "deletion_scheduled" in path:
-            results["skip"].append((path, "scheduled for deletion"))
-            continue
 
         cover = OUT_DIR / f"{path}.jpg"
         asset = resolve_asset(path)
